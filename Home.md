@@ -1,1 +1,1 @@
-Welcome to the cacheman wiki!
+Welcome to the Cacheman wiki!
